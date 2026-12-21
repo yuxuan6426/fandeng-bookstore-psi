@@ -1,0 +1,138 @@
+{
+  "payment_channels": [
+    "会员卡支付",
+    "现金",
+    "银行卡支付",
+    "聚合支付",
+    "对公转账"
+  ],
+  "barcode_routing": {
+    "book_prefixes": [
+      "978",
+      "979"
+    ],
+    "drink_exact": [
+      "DEMO-DRINK"
+    ],
+    "other_exact": [
+      "DEMO-ACTIVITY"
+    ],
+    "cultural_prefixes": [
+      "DEMO-GIFT"
+    ],
+    "drink_keywords": [
+      "咖啡",
+      "美式",
+      "拿铁",
+      "气泡",
+      "龙井",
+      "白茶",
+      "红茶",
+      "普洱",
+      "乌龙",
+      "抹茶",
+      "茶",
+      "果汁",
+      "奶"
+    ],
+    "other_keywords": [
+      "拼豆",
+      "活动",
+      "笔记本",
+      "书签",
+      "会员",
+      "场地",
+      "课程",
+      "沙龙"
+    ]
+  },
+  "kingdee_layer1": {
+    "daily_force_codes": [
+      "DEMO-PAPER"
+    ],
+    "drink_exact_codes": [
+      "DEMO-COFFEE"
+    ],
+    "drink_prefixes": [
+      "DEMO-BAR-"
+    ],
+    "drink_keywords": [
+      "白茶",
+      "龙井",
+      "乌龙",
+      "红茶",
+      "普洱",
+      "大红袍",
+      "玫瑰花",
+      "枸杞",
+      "咖啡豆",
+      "抹茶粉",
+      "糖包",
+      "橙汁",
+      "果浆",
+      "牛奶",
+      "气泡水",
+      "糖浆",
+      "冰杯",
+      "热杯",
+      "冰杯平盖",
+      "冰杯拱盖",
+      "热饮盖",
+      "一次性咖啡杯",
+      "一次性杯盖",
+      "吸管",
+      "杯套",
+      "杯托"
+    ],
+    "packaging_prefixes": [
+      "DEMO-CUP-"
+    ]
+  },
+  "kingdee_layer2_daily": {
+    "subcategories": [
+      "拼豆与手作",
+      "可售衍生/活动耗材",
+      "书籍与绘本采购",
+      "文创与陈列采购",
+      "门店日常运营耗材"
+    ],
+    "beads_keywords": [
+      "拼豆",
+      "豆板",
+      "熨烫纸",
+      "烫布",
+      "手工镊子"
+    ],
+    "books_keywords": [
+      "书籍",
+      "绘本",
+      "图书"
+    ],
+    "resale_activity_keywords": [
+      "笔记本",
+      "书签",
+      "马克笔",
+      "油画棒",
+      "水彩",
+      "画纸",
+      "手工",
+      "活动"
+    ],
+    "cultural_prefixes": [
+      "DEMO-DISPLAY-"
+    ],
+    "cultural_keywords": [
+      "摆件",
+      "挂件",
+      "灯笼",
+      "铃铛",
+      "玩偶",
+      "手账",
+      "文创"
+    ]
+  },
+  "default_book_discount_by_source": {},
+  "default_book_discount_by_publisher": {},
+  "default_cultural_discount": 1.0,
+  "default_book_discount": 1.0
+}

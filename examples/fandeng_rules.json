@@ -1,0 +1,14 @@
+{
+  "barcode_routing": {
+    "drink_exact": [
+      "DEMO-DRINK"
+    ]
+  },
+  "kingdee_layer1": {
+    "packaging_prefixes": [
+      "DEMO-CUP-"
+    ]
+  },
+  "default_book_discount_by_source": {},
+  "default_book_discount_by_publisher": {}
+}
